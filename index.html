@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ethan Harvey</title>
+<meta name="description" content="Ethan Harvey: low-latency systems, high-performance computing and machine learning. BE(Hons)/ME, University of Queensland.">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1><a href="#about">Ethan Harvey</a></h1>
+  <nav></nav>
+</header>
+<main></main>
+<script src="content.js"></script>
+<script>
+const main = document.querySelector('main'), nav = document.querySelector('nav');
+function add(parent, tag, text, cls) {
+  const el = parent.appendChild(document.createElement(tag));
+  if (text) el.textContent = text;
+  if (cls) el.className = cls;
+  return el;
+}
+for (const s of SECTIONS) {
+  const id = s.title.toLowerCase().replace(/[^a-z]+/g, '-');
+  add(nav, 'a', s.title).href = '#' + id;
+  const sec = add(main, 'section'); sec.id = id;
+  add(sec, 'h2', s.title);
+  if (s.text) add(sec, 'p', s.text);
+  for (const i of s.items || []) {
+    const a = add(sec, 'article');
+    add(a, 'h3', i.name);
+    if (i.date) add(a, 'p', i.date, 'meta');
+    if (i.text) add(a, 'p', i.text);
+    if (i.skills) add(a, 'p', i.skills, 'meta');
+    for (const [label, url] of i.links || []) add(a, 'a', label, 'link').href = url;
+  }
+}
+// The browser can't jump to a #section until the script has built it
+if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+</script>
+</body>
+</html>

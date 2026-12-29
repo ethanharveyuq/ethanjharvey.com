@@ -1,0 +1,82 @@
+# About
+Fourth-year BE(Hons)/ME software engineering student and Vice-Chancellor’s Scholar at UQ, focused on low-level systems, high-performance computing, AI and mathematics.
+
+
+# Currently working on
+
+## C++ multiplayer game engine
+A from-scratch client/server engine targeting 100 concurrent clients, with a focus on latency and throughput.
+skills: C++, networking, concurrency, profiling
+
+
+# Projects
+
+## Molecular dynamics parallelisation
+Lennard-Jones simulator written from scratch, made 27x faster than the scalar baseline on an HPC cluster.
+skills: C++, AVX2, OpenMP, SLURM, perf
+link: Code | https://github.com/ethanharveyuq/lennard-jones-molecular-dynamics
+
+## Lightning strike localisation
+Estimates strike position and time from GPS-timestamped arrivals across a community network of about 49 detectors.
+skills: Python, SciPy, PostgreSQL, TDOA, nonlinear least squares
+
+## Graduation video clipper
+Cuts hour-long ceremony recordings into per-graduate clips using speech recognition and person tracking.
+skills: WhisperX, fuzzy matching, computer vision
+
+## Accreditation helper
+Team-built, startup-style tool that helps universities organise and automate accreditation cycles.
+
+
+# Experience
+
+## Research Assistant, UQ
+date: June – July 2026
+Built a PyTorch pipeline that identifies which of 49 power-grid sensors produced a signal, with over 60% accuracy.
+skills: Python, PyTorch, transformers, time series
+link: Code | https://github.com/ethanharveyuq/power-anomaly-detection
+
+## Intern, Edexia AI
+date: September 2025 – January 2026
+Evaluated internal LLM tools against structured test sets to find edge cases and inconsistencies.
+skills: LLM evaluation, prompt design
+
+## UQ–Nantong Study Tour, China
+date: November – December 2026
+Four-week program building a team startup project.
+
+## Private tutor and assistant swimming coach
+Explaining and giving feedback clearly.
+
+
+# Education
+
+## University of Queensland
+date: February 2024 – December 2028
+Bachelor of Engineering (Honours) / Master of Engineering, Software. GPA 6.26/7.
+
+
+# Awards
+
+## 1st, UQCS Citadel Cybersecurity Challenge
+
+## Dean’s Commendation for Academic Excellence
+date: 2026
+
+## UQ Vice-Chancellor’s Scholarship
+date: 2024 – present
+
+## ATAR 99.95
+date: 2023
+
+
+# Swimming
+National-level competitive swimmer with top 20 national rankings and state medals; competed at the 2026 Commonwealth Games Trials while studying full-time.
+
+
+# Contact
+
+## Brisbane, Australia
+link: Email | mailto:ethanjharvey06@gmail.com
+link: LinkedIn | https://www.linkedin.com/in/ethanharvey-9b308827a/
+link: GitHub | https://github.com/ethanharveyuq

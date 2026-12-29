@@ -14,7 +14,6 @@
   <nav></nav>
 </header>
 <main></main>
-<script src="content.js"></script>
 <script>
 const main = document.querySelector('main'), nav = document.querySelector('nav');
 function add(parent, tag, text, cls) {
@@ -23,6 +22,30 @@ function add(parent, tag, text, cls) {
   if (cls) el.className = cls;
   return el;
 }
+// "# " starts a section, "## " starts an entry; date:, skills: and link: are optional
+function parse(txt) {
+  const sections = [];
+  let section, target;
+  for (const line of txt.split(/\r?\n/).map(l => l.trim()).filter(Boolean)) {
+    const field = line.match(/^(date|skills|link):\s*(.*)$/i);
+    if (line.startsWith('## ') && section) {
+      section.items.push(target = { name: line.slice(3), links: [] });
+    } else if (line.startsWith('# ')) {
+      sections.push(section = target = { title: line.slice(2), items: [] });
+    } else if (!target) {
+      continue;
+    } else if (field && field[1].toLowerCase() === 'link') {
+      const [label, url] = field[2].split('|').map(x => x.trim());
+      if (url) target.links?.push([label, url]);
+    } else if (field) {
+      target[field[1].toLowerCase()] = field[2];
+    } else {
+      target.text = target.text ? target.text + ' ' + line : line;
+    }
+  }
+  return sections;
+}
+function render(SECTIONS) {
 for (const s of SECTIONS) {
   const id = s.title.toLowerCase().replace(/[^a-z]+/g, '-');
   add(nav, 'a', s.title).href = '#' + id;
@@ -40,6 +63,11 @@ for (const s of SECTIONS) {
 }
 // The browser can't jump to a #section until the script has built it
 if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}
+fetch('content.txt', { cache: 'no-cache' })
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
+  .then(t => render(parse(t)))
+  .catch(e => { console.error(e); add(main, 'p', 'Could not load content.txt.'); });
 </script>
 </body>
 </html>

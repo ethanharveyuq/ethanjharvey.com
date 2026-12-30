@@ -2,13 +2,6 @@
 Fourth-year BE(Hons)/ME software engineering student and Vice-Chancellor’s Scholar at UQ, focused on low-level systems, high-performance computing, AI and mathematics.
 
 
-# Currently working on
-
-## C++ multiplayer game engine
-A from-scratch client/server engine targeting 100 concurrent clients, with a focus on latency and throughput.
-skills: C++, networking, concurrency, profiling
-
-
 # Projects
 
 ## Molecular dynamics parallelisation
@@ -70,8 +63,12 @@ date: 2024 – present
 date: 2023
 
 
-# Swimming
-National-level competitive swimmer with top 20 national rankings and state medals; competed at the 2026 Commonwealth Games Trials while studying full-time.
+# Extracurricular
+
+## Swimming, National-level competitive swimmer with top 20 national rankings and state medals; competed at the 2026 Commonwealth Games Trials while studying full-time.
+date: March 2021 - June 2026
+
+## French, self taught B1 level proficiency.
 
 
 # Contact
